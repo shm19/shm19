@@ -14,9 +14,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/shm19/liquiditymapperfast">liquiditymapperfast</a></h4>
-      Free, open-source live liquidity heatmap, order book and footprint for BTC. No sign-up.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+      <h4>🐦 <a href="https://github.com/shm19/Twitter-clone">Twitter-clone</a></h4>
+      Social backend on NestJS and Postgres: JWT with rotating refresh tokens and reuse detection, keyset pagination, denormalized counters and a fan-out-on-read timeline.<br/><br/>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h4>🚦 <a href="https://github.com/shm19/rate-limiter">rate-limiter</a></h4>
@@ -28,7 +28,19 @@
     <td width="50%" valign="top">
       <h4>📈 <a href="https://github.com/shm19/product-list">product-list</a></h4>
       A CRUD API turned horizontal-scaling lab: nginx load balancing, connection pooling, Postgres streaming read replicas, k6 load tests.<br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white"/> <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧊 <a href="https://github.com/shm19/caching">caching</a></h4>
+      Caching failure-mode lab: reproduces a cold-start stampede on a Redis cache-aside API, then fixes it with a per-key <code>SET NX EX</code> lock and negative caching.<br/><br/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📼 <a href="https://github.com/shm19/mini-youtube-S3">mini-youtube-S3</a></h4>
+      Video backend on S3: multipart uploads through presigned part URLs, byte-range (206) streaming and bounded parallel reads, on LocalStack.<br/><br/>
+      <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/> <img src="https://img.shields.io/badge/LocalStack-2D2D2D?style=flat-square&logo=localstack&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h4>🎬 <a href="https://github.com/shm19/Video-upload-pipeline">Video-upload-pipeline</a></h4>
@@ -38,9 +50,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🪵 <a href="https://github.com/shm19/LogPipe-kafka">LogPipe-kafka</a></h4>
-      A centralised log aggregation pipeline built on Kafka.<br/><br/>
-      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+      <h4>☕ <a href="https://github.com/shm19/cafe-reserve-mvp">Cafe Reserve</a></h4>
+      Mobile-first cafe booking app: reserve a table, invite friends, split the bill. Owner dashboard included. Persian RTL UI.<br/><br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/shm19/Abuse-Masker">Abuse-Masker</a></h4>

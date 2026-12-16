@@ -51,7 +51,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>☕ <a href="https://github.com/shm19/cafe-reserve-mvp">Cafe Reserve</a></h4>
-      Mobile-first cafe booking app: reserve a table, invite friends, split the bill. Owner dashboard included. Persian RTL UI.<br/><br/>
+      Research-led product for booking cafes in Iran: 300 surveys and 15 interviews → personas, market sizing, business model → a working MVP for booking, group invites and bill splitting.<br/><br/>
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
